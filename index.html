@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Happy Birthday!</h1>
+        <p class="sub-text">Not much but harap awak suka.</p>
+
+        <div class="buttons">
+            <a href="letter.html" class="btn">Surat</a>
+            <a href="mini_game.html" class="btn">Mini Game</a>
+        </div>
+    </div>
+
+    <!-- CONFETTI SCRIPT -->
+    <canvas id="confetti-canvas" class="hidden"></canvas>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        window.onload = () => {
+            // Unhide canvas
+            const canvas = document.getElementById('confetti-canvas');
+            canvas.classList.remove('hidden');
+
+            confetti({
+                particleCount: 100,
+                spread: 70,
+                origin: { y: 0.6 },
+                colors: ['#ff4d6d', '#ffb347', '#ffd6a5']
+            });
+
+            // hide canvas after 5s
+            setTimeout(() => {
+                canvas.classList.add('hidden');
+            }, 5000);
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+/*global*/
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#d9534f, #c9302c);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 5px;
+    background: #fff;
+    color: #8B0000;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/*letter page*/
+
+.nav-btn {
+    display: inline-block;
+    padding: 8px 15px;
+    margin-bottom: 15px;
+    background: #fff;
+    color: #8B0000;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.letter-box {
+    background: #fff;
+    color: #8B0000;
+    padding: 20px;
+    border-radius: 15px;
+    max-height: 300px;
+    overflow-y: scroll;
+    text-align: left;
+    margin-top: 20px;
+}
+
+/*mini game page*/
+
+/* ===== Cake container ===== */
+.cake-container {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin: 30px auto;
+}
+
+/* ===== Timer ===== */
+.timer {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+/* ===== Popup ===== */
+.popup {
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  color: #8B0000;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  z-index: 100;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ===== Confetti ===== */
+#confetti-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+}
+
+/* ===== Cake slice (FINAL VERSION) ===== */
+.slice {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(#ffd6a5, #fcbf49);
+  clip-path: polygon(50% 50%, 100% 0, 100% 100%);
+  border-bottom-left-radius: 80% 40%;
+  border-bottom-right-radius: 80% 40%;
+  transform-origin: 50% 50%;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  z-index: 10;
+  display: none;
+}
+
+/* ===== Slice rotation ===== */
+.s1 { 
+    transform: rotate(0deg); 
+}
+.s2 { 
+    transform: rotate(60deg); 
+}
+.s3 { 
+    transform: rotate(120deg); 
+}
+.s4 { 
+    transform: rotate(180deg); 
+}
+.s5 { 
+    transform: rotate(240deg); 
+}
+.s6 { 
+    transform: rotate(300deg); 
+}
